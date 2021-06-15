@@ -2,7 +2,7 @@
 
 ## contributions steps
 
-**[Create new issue](https://github.com/NFDI4Chem/rxno/issues/new) NFDI4Chem/rxno issue**. The description we should provide an overview of the contribution you are planning to do.
+**Create new issue** (for community involvement use [rsc-ontologies/rxno](https://github.com/rsc-ontologies/rxno/issues), for small internal issues use [NFDI4Chem/rxno](https://github.com/NFDI4Chem/rxno/issues) . The description we should provide an overview of the contribution you are planning to do.
 * currently we planning to organize issues around *terms with the same parent class*: 
    * 1 issue will request introduction of children terms of the same class,
    * more than 15 or so terms should be broken into more than 1 issue
