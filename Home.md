@@ -18,6 +18,8 @@ After all commits necessary for the contribution are done, and before creating a
 
 Create a [PR](https://github.com/NFDI4Chem/rxno/pulls) **from** [NFDI4Chem/rxno](https://github.com/NFDI4Chem/rxno/) issue-branch **to** [rsc-ontologies/rxno](https://github.com/rsc-ontologies/rxno) master branch.
 * should look like `base repository:rsc-ontologies/rxno` `base: master`  <- `head repository: NFDI4Chem/rxno` `compare:issue-branch`
+* If **PR is not ready to be merge include "Draft:"** in the MR title. Remove it once all work is completed. 
+
 
 ## Terms included
 [Spreadsheet](https://docs.google.com/spreadsheets/d/16xSdkM0e5fog2Zl8FgGs3QlBr2s5YY8sS3anavImT00/)
