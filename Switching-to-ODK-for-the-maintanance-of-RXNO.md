@@ -20,5 +20,5 @@ First of all we need an wokring environment setup with ODK. As, at the moment, O
    - installing [Docker](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository)
    - installing [ODK](https://github.com/INCATools/ontology-development-kit/blob/master/docs/CreatingRepo.md#1-install-requirements)
    - installing GitHub Desktop for GUI based working with GIT like [this](https://meshworld.in/install-github-desktop-on-ubuntu-20-04-or-ubuntu-based-distributions/) - go for the .deb
-   - installing Protegé for the manual edits in RXNO
-   - installing ROBOT for automatic ontology work
+   - installing Protegé for the manual edits in RXNO, like [this](http://protegeproject.github.io/protege/installation/)
+   - installing ROBOT for automatic ontology work, like[this](http://robot.obolibrary.org/)
