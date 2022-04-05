@@ -8,8 +8,14 @@ So RXNO and MOP have to be updated accordingly. THis Wiki page exists to documen
 # ODK prerequisits
 First of all we need an wokring environment setup with ODK. As, at the moment, ODK depends on Dockerm, we need an operating system that has Docker installed. Unfortunately, not all contribnutors might not have the prerequisites for such a setup (e.g. corporate Windows PC/Laptop with no permission to install Docker). Thus it is best to have a Virtual Maschine in which all needed software is installed and which can be used solely for the ontology maintanance/edit work.
 ## Setting up ODK VM
-1. Choice of VM --> [Lubuntu](https://lubuntu.me/), because it is Ubuntu based but small and fast thus perfect for running in VM
-2. Choise of VM environtment --> on windows 10 and above it might be better to use the Hyper-V environment instead of Oracle's Virtual Box
+1. Choise of VM environtment - Virtual Box vs. Hyper-V
+   - on Windows maschines that have Hyper-V you probably want to use this instead of Oracle's Virtual Box
+2. Choice of VM --> [Lubuntu](https://lubuntu.me/), because it is Ubuntu based but small and fast thus perfect for running in VM
+   - for Hyper-V based Ubuntu VMs you probably want to edit the screen resolution, like [this](https://arcanecode.com/2020/12/28/adjust-the-screen-resolution-of-an-ubuntu-hyper-v-virtual-machine/):
+      1. `sudo vim /etc/default/grub`
+      2. add `video=hyperv_fb:[your resolution]` after `GRUB_CMDLINE_LINUX_DEFAULT="quiet splash ` 
+           - e.g. `GRUB_CMDLINE_LINUX_DEFAULT="quiet splash video=hyperv_fb:1920x1080" `
+      3. enable with `sudo update-grub` and then reboot VM
 3. after having a Lubuntu VM set up the follwoing apps need to be intalled in it
    - installing [Docker](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository)
    - installing [ODK](https://github.com/INCATools/ontology-development-kit/blob/master/docs/CreatingRepo.md#1-install-requirements)
