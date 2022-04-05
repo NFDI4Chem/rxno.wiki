@@ -32,4 +32,6 @@ First of all we need an wokring environment setup with ODK. As, at the moment, O
                Exec=bash [/your/path/to/]Protege-5.5.0/run.sh
                Name=Protege```
           - make it executable with `chmod a+x Protege.desktop`
-   - installing ROBOT for automatic ontology work, like[this](http://robot.obolibrary.org/)
+   - installing ROBOT for automatic ontology work
+        - have JAVA installed (e.g. running `sudo apt install openjdk-17-jre-headless`)
+        - install ROBOT like [this](http://robot.obolibrary.org/)
