@@ -5,7 +5,7 @@ One main aspect when trying to fix/work on these issues is the need to have a pr
 
 So RXNO and MOP have to be updated accordingly. THis Wiki page exists to document this update process.
 
-# Setting up VM with ODK, Protege, GitHub Desktop and ROBOT
+## Setting up VM with ODK, Protege, GitHub Desktop and ROBOT
 First of all we need a working environment setup with ODK. As, at the moment, ODK depends on Docker, we need an operating system that has Docker installed. Unfortunately, not all contributors might have the prerequisites for such a setup (e.g. corporate Windows PC/Laptop with no permission to install Docker). Thus it is best to have a Virtual Machine that contains also other software which is needed for the ontology maintanance/edit work. Basically just using this VM to run some ODK commands when producing a new release might be sufficient. However as one might want to debug or edit the ontology, it seems a good idea to also have tools for this installed. So I installed Java & ROBOT, to be able to do ROBOT stuff in the ODK migration process (like get TSVs with only the RXNO classes nd properties). GitHub Desktop to be able to pull and push from within the VM. And Protege to be able to look at owl files.
 1. Choise of VM environtment - Virtual Box vs. Hyper-V
    - on Windows maschines that have Hyper-V you probably want to use this instead of Oracle's Virtual Box
