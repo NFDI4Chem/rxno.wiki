@@ -35,5 +35,8 @@ First of all we need a working environment setup with ODK. As, at the moment, OD
         - have JAVA installed (e.g. running `sudo apt install openjdk-17-jre-headless`)
         - install ROBOT like [this](http://robot.obolibrary.org/)
 ## Migrating RXNO to ODK
-1. cloning RXNO to VM
+1. make an emtpy ODK style repo using the seed script, see [here](https://github.com/INCATools/ontology-development-kit/blob/master/docs/CreatingRepo.md) 
+    - create a rxno-odk.yaml based on an [PATOs config](https://github.com/INCATools/ontology-development-kit/blob/master/configs/pato-odk.yaml)
+    - run the seed script and copy from ODK created `target/rxno/` all but the `.git` dir into a manually created dir called `rxno_odk`
+    - when trying to pushing these first changes to the issue branch using GitHub Desktop, I ran into the problem of it not recognizing my login credential for this repo, although it works fine with other NFDI4Chem repos or mine in the VM and also with the NFDI4Chem/rxno fork from the Windows Host OS. But I got it resolved by creating a [Personal access token (PTA)](https://github.com/settings/tokens), logging out of Github Desktop in the VM and using the PTA as password when asked for my credentials upon pushing again.
 2. 
